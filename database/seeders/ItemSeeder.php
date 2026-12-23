@@ -22,6 +22,7 @@ class ItemSeeder extends Seeder
             ['name' => 'Pink Plushie', 'description' => 'atsuiiiii atsukute hikara bisou', 'category' => 'Other', 'location_found' => 'GOR Gym', 'date_found' => '2026-03-28', 'photo' => 'hoshinoplushie.jpg'],
             ['name' => 'Phone Holder', 'category' => 'Accessories', 'location_found' => 'A1301', 'date_found' => '2026-11-19', 'photo' => 'phonestand.jpg'],
             ['name' => 'Toyota Corolla', 'description' => 'Running in the 20s', 'category' => 'Other', 'location_found' => 'LSC', 'date_found' => '2026-11-13', 'photo' => 'toyotacorolla.jpg'],
+            ['name' => 'Black Phone', 'description' => 'Screen shows a "BINUS Lost & Found - Presentation Script". The owner probably needs it back soon.', 'category' => 'Electronics', 'location_found' => 'Presentation Room', 'date_found' => '2026-12-22', 'photo' => 'script-phone.jpg'],
         ];
 
         foreach ($items as $data){

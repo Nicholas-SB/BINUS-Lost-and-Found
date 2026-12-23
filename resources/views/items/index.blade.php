@@ -20,7 +20,8 @@
         @forelse ($items as $item)
             <div class="col-md-4 mb-4">
                 <div class="card h-100">
-                    <img src="{{ asset('storage/' . $item->photo_path) }}" class="card-img-top" style="height: 220px; object-fit: cover;">
+                    {{-- Demo exception: shift the "script phone" photo up so its on-screen heading shows on the card --}}
+                    <img src="{{ asset('storage/' . $item->photo_path) }}" class="card-img-top" style="height: 220px; object-fit: cover; object-position: center {{ $item->photo_path === 'items/script-phone.jpg' ? '25%' : '50%' }};">
                     <div class="card-body">
                         <a href="{{ route('items.show', $item) }}" class="stretched-link"></a>
                         <div class="d-flex justify-content-between align-items-start gap-2 mb-1">
